@@ -26,7 +26,7 @@ export default function App(){
 
   return(
     <div>
-      <h1>ToDo</h1>git commit -m "React memoization project"
+      <h1>ToDo</h1>
 
       <input 
       placeholder='Нова задача'
